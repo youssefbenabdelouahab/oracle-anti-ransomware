@@ -1,0 +1,16 @@
+Extraits des sorties RMAN communiquées pendant l’essai de restauration.
+
+Restauration du fichier de contrôle :
+output file name=/opt/oracle/oradata/control01.ctl
+Finished restore at 22-DEC-26
+
+Restauration et bascule des fichiers de données :
+Finished restore at 22-DEC-26
+datafile 1 switched to datafile copy
+datafile 15 switched to datafile copy
+
+Récupération après catalogage de la sauvegarde du journal 3 :
+executing command: SET until clause (SEQUENCE)
+archived log file name=/opt/oracle/oradata/1_3_1246941607.dbf thread=1 sequence=3
+media recovery complete, elapsed time: 00:00:03
+Finished recover at 22-DEC-26

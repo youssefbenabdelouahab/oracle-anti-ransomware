@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+!evidence/restore-open.log
+!evidence/rman-validation.log
+evidence/*_reference.csv
+evidence/private/
+*.bak
+*.bkp
+*.dmp
+*.ctl
+*.dbf
