@@ -1,0 +1,10 @@
+db_name='FREE'
+enable_pluggable_database=TRUE
+control_files='/opt/oracle/oradata/control01.ctl'
+db_create_file_dest='/opt/oracle/oradata'
+audit_file_dest='/opt/oracle/oradata/adump'
+log_archive_dest_1='LOCATION=/opt/oracle/oradata/arch'
+sga_target=1024M
+pga_aggregate_target=256M
+processes=300
+job_queue_processes=0
